@@ -79,15 +79,6 @@ The application follows a **Modular Component-Based Architecture** (MCBA) design
 
 ---
 
-## 🌾 Featured: AgroSense AI Integration
-
-The portfolio highlights **AgroSense AI**, a specialized intelligence platform for Maharashtra farmers. 
-- **Oversupply Detection**: Predictive modeling for crop distribution.
-- **Market Intelligence**: Live pricing and government scheme data fetching.
-- **Tech Stack**: Integrated directly into the portfolio's filterable gallery as a Tier-1 project.
-
----
-
 ## 🛠 Setup & Development
 
 ```bash
